@@ -1,0 +1,214 @@
+.automate-ai-banner {
+  position: relative;
+  background-image: url("../img/homepage/banner-bg.webp");
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  overflow: hidden;
+
+  @media (max-width: 767px) {
+    background-position: left top;
+  }
+
+  .banner-content {
+    padding-top: 120px;
+
+    @media (max-width: 1199px) {
+      padding-top: 80px;
+    }
+    @media (max-width: 991px) {
+      padding-top: 120px;
+    }
+
+    .happy-clients {
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      padding: 16px 23.5px;
+      border-radius: 50px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: linear-gradient(90deg, rgba(255, 84, 31, 0.13) 0%, rgba(255, 84, 31, 0.04) 100%);
+      transition: all 0.3s ease;
+
+      @media (max-width: 991px) {
+        padding: 14px 20px;
+      }
+      @media (max-width: 767px) {
+        padding: 10px 20px;
+      }
+
+      .clients-avatars {
+        display: flex;
+        align-items: center;
+
+        span {
+          width: 41px;
+          height: 41px;
+          border-radius: 999px;
+          overflow: hidden;
+          transition: transform 0.3s ease;
+
+          @media (max-width: 767px) {
+            width: 32px;
+            height: 32px;
+          }
+
+          &:not(:first-child) {
+            margin-left: -13px;
+
+            @media (max-width: 991px) {
+              margin-left: -20px;
+            }
+          }
+
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+          }
+        }
+      }
+
+      .clients-ratings {
+        text-align: left;
+
+        .client-stars {
+          display: flex;
+          gap: 3px;
+
+          svg {
+            width: 14px;
+            height: 14px;
+            display: block;
+            transition: transform 0.3s ease;
+          }
+        }
+
+        p {
+          margin: 6px 0 0;
+          font-size: 17px;
+          font-weight: 400;
+          line-height: 21.7px;
+          color: #FFFFFFA6;
+          transition: color 0.3s ease;
+
+          @media (max-width: 767px) {
+            font-size: 14px;
+            line-height: 18px;
+          }
+        }
+      }
+
+      &:hover {
+        transform: translateY(-3px);
+        border-color: rgba(255, 84, 31, 0.45);
+        background: linear-gradient(90deg, rgba(255, 84, 31, 0.20) 0%, rgba(255, 84, 31, 0.06) 100%);
+        box-shadow: 0px 18px 40px rgba(0, 0, 0, 0.35), 0px 0px 0px 1px rgba(255, 84, 31, 0.12);
+
+        .clients-ratings {
+          .client-stars {
+            svg {
+              transform: translateY(-1px);
+            }
+          }
+
+          p {
+            color: rgba(255, 255, 255, 0.85);
+          }
+        }
+      }
+
+      &:active {
+        transform: translateY(0px);
+      }
+    }
+
+    .banner-btns {
+      display: flex;
+      gap: 23px;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+
+      @media (max-width: 575px) {
+        gap: 12px;  
+      }
+    }
+
+  }
+
+  .clients-stats {
+    padding-top: 83px;
+
+    @media (max-width: 1199px) {
+      padding-top: 60px;
+    }
+    @media (max-width: 767px) {
+      padding-top: 40px;
+      
+    }
+
+    .stats-wrapper {
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      padding: 44.5px 16px;
+
+      @media (max-width: 1199px) {
+          padding: 25px 15px;
+      }
+
+    .stats-item {
+      position: relative;
+      padding: 16px 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+
+      .stats-label {
+        font-size: 23px;
+        font-weight: 400;
+        line-height: 1.2;
+        color: $color-primary;
+        margin-bottom: 13px;
+
+        @media (max-width: 991px) {
+          font-size: 20px;
+          margin-bottom: 5px;
+        }
+      }
+
+      .stats-value {
+        font-size: 46px;
+        font-weight: 700;
+        line-height: 1.1;
+        color: $color-white;
+        margin: 0;
+      }
+    }
+
+    .stats-divider {
+      &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+        width: 1px;
+        height: 134px;
+        background: rgba(255, 255, 255, 0.10);
+        display: none;
+      }
+
+      @media (min-width: 768px) {
+        &::after {
+          display: block;
+        }
+      }
+    }
+
+
+  }
+  }
+}

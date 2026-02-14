@@ -1,0 +1,121 @@
+.main-header {
+  position: relative;
+  z-index: 20;
+
+  @media (max-width: 991px) {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    right: 0;
+    width: 100%;
+  }
+
+  .navbar {
+    padding: 0;
+    margin-top: 50px;
+    background: transparent;
+
+    @media (max-width: 991px) {
+      margin-top: 0px;
+    }
+
+    .navbar-brand {
+      img {
+        width: 54px;
+        height: auto;
+        display: block;
+      }
+    }
+
+    @media (max-width: 991px) {
+      .navbar-toggler {
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        padding: 12px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &:focus {
+          box-shadow: none;
+        }
+      }
+
+      .menu-collapse-wrapper{
+        border: 1px solid $color-primary;
+        border-radius: 10px;
+        padding: 16px;
+        background: $color-secondary;
+        filter: blur(0.5px);
+        margin-top: 15px;
+      }
+    }
+
+
+
+    .navbar-nav {
+      gap: 65px;
+
+      @media (max-width: 991px) {
+        gap: 15px;
+        margin-bottom: 15px;
+      }
+
+      .nav-item {
+        .nav-link {
+          color: $color-white;
+          font-size: 22px;
+          font-weight: 400;
+          padding: 0;
+          position: relative;
+          transition: all 0.3s ease;
+
+          @media (max-width: 991px) {
+            font-size: 18px;
+            line-height: 1.2;
+          }
+
+          &::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: -10px;
+            width: 0;
+            height: 2px;
+            background: $color-primary;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+
+            @media (max-width: 991px) {
+              display: none;
+            }
+          }
+
+          &:hover {
+            transform: translateY(-2px);
+
+            &::after {
+              width: 100%;
+            }
+          }
+
+          &.is-active {
+            font-weight: 700;
+
+            @media (max-width: 991px) {
+              color: $color-primary;
+            }
+
+            &::after {
+              width: 100%;
+              left: 0;
+              transform: none;
+            }
+          }
+        }
+      }
+    }
+
+  }
+}

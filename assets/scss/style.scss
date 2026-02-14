@@ -1,0 +1,17 @@
+// Plugins Css
+@import "plugins/bootstrap";
+
+// Variables MUST be first
+@import "base/variables";
+
+// Base Css
+@import "base/sk-modernist";
+@import "base/default";
+@import "base/header";
+@import "base/footer";
+
+// Home Page
+@import "homepage/banner";
+@import "homepage/design-smarter-cta";
+@import "homepage/ai-features";
+@import "homepage/choose-plan-section";

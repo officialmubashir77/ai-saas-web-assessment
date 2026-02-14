@@ -1,0 +1,241 @@
+.choose-plan-section {
+  background-image: url('../img/homepage/choose-plan-bg.webp');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  padding: 90px 0 110px;
+  position: relative;
+
+  @media (max-width: 1199px) {
+    padding: 50px 0 50px;
+  }
+
+  .choose-plan-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+
+    @media (max-width: 1199px) {
+      gap: 25px;
+    }
+  }
+
+  .text-cont {
+    max-width: 780px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .section-content {
+      @media (max-width: 1199px) {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .plan-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 333px;
+  background: rgba(255, 255, 255, 0.1);
+  list-style: none;
+  margin: 0;
+  gap: 0;
+
+  li {
+    margin: 0;
+  }
+
+  .plan-toggle-btn {
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #919191;
+    font-size: 16px;
+    line-height: 24px;
+    padding: 5px 32px;
+    border-radius: 20px;
+    transition: 0.2s ease;
+
+    &.active {
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+    }
+  }
+}
+
+  .choose-plan-row {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    @media (max-width: 991px) {
+      max-width: 450px;
+    }
+  }
+
+  .plan-card {
+    background: #1b1b1c;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+
+    @media (max-width: 1199px) {
+      padding: 20px;
+      gap: 15px;
+    }
+    @media (max-width: 991px) {
+      border-radius: 20px;
+    }
+
+    &.is-left {
+      border-top-left-radius: 20px;
+      border-bottom-left-radius: 20px;
+    }
+
+    &.is-right {
+      border-top-right-radius: 20px;
+      border-bottom-right-radius: 20px;
+    }
+
+    &.is-pro {
+      border-radius: 20px;
+      border: 3px solid #ff7044;
+    }
+  }
+
+  .plan-head {
+    padding: 0 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    @media (max-width: 1199px) {
+      padding: 0 10px;
+      gap: 15px;
+    }
+    @media (max-width: 767px) {
+      gap: 10px;
+    }
+  }
+
+  .plan-name {
+    font-size: 18px;
+    line-height: normal;
+    color: #fff;
+
+    &.pro {
+      font-size: 30px;
+      color: #ff541f;
+      font-weight: 700;
+    }
+  }
+
+  .plan-desc {
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  .plan-price {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .plan-amount {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -1.6px;
+    color: #fff;
+    line-height: normal;
+  }
+
+  .plan-period {
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  .plan-badge {
+    background: #ff541f;
+    color: #fff;
+    font-size: 12px;
+    line-height: 14px;
+    padding: 5px 8px;
+    border-radius: 24px;
+    font-weight: 700;
+  }
+
+  .plan-sep {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.2) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+  }
+
+  .plan-body {
+    padding: 0 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    @media (max-width: 1199px) {
+      padding: 0 10px;
+    }
+  }
+
+  .plan-included {
+    font-size: 16px;
+    line-height: 24px;
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  .plan-features {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    @media (max-width: 767px) {
+      gap: 10px;
+    }
+
+    li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: rgba(255, 255, 255, 0.75);
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+
+  .plan-icon {
+    width: 24px;
+    height: 24px;
+    flex: 0 0 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1px;
+
+    svg {
+      display: block;
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+}
